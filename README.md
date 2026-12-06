@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Cyber-Muse-Nova/makefun-checkers-codex/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Cyber-Muse-Nova/makefun-checkers-codex/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic English draughts engine using bitboards, iterative deepening, alpha–beta search, capture extensions, and a fixed trial node budget. `main.py` is the self-contained submission packed by the official make.fun CLI.
+A deterministic English draughts engine using bitboards, iterative deepening, and principal variation search. Its four-unit evaluator was trained on deeper search scores for 4,650 positions from 170 seeded self-play games using the public make.fun practice engine. The quantized weights and search are self-contained in `main.py`, which was packed by the official make.fun CLI.
 
 ## Run it
 
